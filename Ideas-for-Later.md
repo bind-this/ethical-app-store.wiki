@@ -1,0 +1,2 @@
+* When last item is removed from cart, cart should be deleted
+* When someone puts product in cart for first time, then two post requests are sent, one to instantiate an order with "Created" status and one to order_products that adds the line item to that specific cart
